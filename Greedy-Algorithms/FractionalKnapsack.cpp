@@ -25,7 +25,7 @@ int main() {
     cout<<"n?";
     if(!(cin>>count)||count<0) return 0;
     vector<Cargo> cargo(count);
-    cout<<"value, item:\n";
+    cout<<"value weight:\n";
     for(int i=0;i<count;++i) {
         cout<<"item "<<i+1<<":\n";
         if(!(cin>>cargo[i].value>>cargo[i].weight)||cargo[i].weight<=0||cargo[i].value<0) return 0;

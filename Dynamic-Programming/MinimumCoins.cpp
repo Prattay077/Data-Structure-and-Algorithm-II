@@ -23,7 +23,7 @@ int main() {
         }
     }
     if(choice[target]<0&&target>0){
-        cout<<"Minimum coins needed = -1\nCoins used: ";
+        cout<<"Minimum coins needed = -1\n";
         return 0;
     }
     cout<<"Minimum coins needed = "<<minimum[target]<<"\nCoins used: ";

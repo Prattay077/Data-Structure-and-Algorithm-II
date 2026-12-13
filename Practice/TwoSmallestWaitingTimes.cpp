@@ -34,5 +34,5 @@ int main() {
     }
     cout<<'\n';
     if(count<2) cout<<"At least two waiting times are required\n";
-    else cout<<"First two waiting times in the report:\n"<<first<<' '<<second<<'\n';
+    else cout<<"Two smallest waiting times:\n"<<first<<' '<<second<<'\n';
 }

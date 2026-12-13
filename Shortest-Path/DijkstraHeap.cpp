@@ -53,7 +53,7 @@ int main() {
     }
     for(int node=0;node<count;++node) {
         cout<<"Node "<<node<<" : ";
-        if(best[node]==LLONG_MAX) cout<<"Not Reachable";
+        if(best[node]==LLONG_MAX) cout<<"Not reachable";
         else cout<<best[node];
         cout<<'\n';
     }

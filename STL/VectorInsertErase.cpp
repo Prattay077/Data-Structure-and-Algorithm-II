@@ -8,6 +8,8 @@ int main() {
     vector<long long> values;
     if(!readSize(count) || !readValues(values,count)) return 0;
     values.emplace(values.begin(),100);
+    display(values);
+    cout<<'\n';
     values.erase(values.begin());
     display(values);
     return 0;

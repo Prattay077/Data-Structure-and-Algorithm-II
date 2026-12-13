@@ -18,11 +18,11 @@
 #include <vector>
 using namespace std;
 pair<int,int> bounds(const vector<int>& scores,int begin,int end,long long& comparisons) {
-    if(end-begin<=2) {
+    if(end-begin==1) return {
+        scores[begin],scores[begin]
+    };
+    if(end-begin==2) {
         ++comparisons;
-        if(end-begin==1) return {
-            scores[begin],scores[begin]
-        };
         return minmax(scores[begin],scores[begin+1]);
     }
     int middle=begin+(end-begin+1)/2;

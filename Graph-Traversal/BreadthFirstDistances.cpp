@@ -47,5 +47,10 @@ int main() {
         }
     }
     cout<<"\nShortest distances from source "<<start<<" : \n";
-    for(int node=0;node<count;++node) cout<<start<<" to "<<node<<" = "<<(distance[node]==INT_MAX?-1:distance[node])<<'\n';
+    for(int node=0;node<count;++node) {
+        cout<<start<<" to "<<node<<" = ";
+        if(distance[node]==INT_MAX) cout<<"Not reachable";
+        else cout<<distance[node];
+        cout<<'\n';
+    }
 }

@@ -172,7 +172,7 @@ Read and manipulate vectors, then represent student records with pairs and neste
 **Cost profile:** Vector exercises take O(n) total time and storage including input/output. Pair examples scale with the input name length L.
 
 - [VectorInput.cpp](STL/VectorInput.cpp): Read and display a vector.
-- [VectorInsertErase.cpp](STL/VectorInsertErase.cpp): Inserts 100 at the front, then erases it again.
+- [VectorInsertErase.cpp](STL/VectorInsertErase.cpp): Inserts 100 at the front and erases it again, showing the vector after each step.
 - [VectorRemoveLast.cpp](STL/VectorRemoveLast.cpp): Guarded pop_back and display.
 - [StudentPair.cpp](STL/StudentPair.cpp): Identifier/name record.
 - [NestedStudentPair.cpp](STL/NestedStudentPair.cpp): Name and nested academic record.
@@ -198,7 +198,7 @@ Apply prefix sums, counting, sorting, scheduling, DP and graph search to focused
 - [MazeShortestRoute.cpp](Practice/MazeShortestRoute.cpp): Shortest open-cell route.
 - [MinimumHeightDifference.cpp](Practice/MinimumHeightDifference.cpp): Minimum sorted-window spread.
 - [MultipleThievesKnapsack.cpp](Practice/MultipleThievesKnapsack.cpp): Independent fractional capacities.
-- [NetworkLogTokenSearch.cpp](Practice/NetworkLogTokenSearch.cpp): Strips spaces from the log, hash-checks each window and verifies matches.
+- [NetworkLogTokenSearch.cpp](Practice/NetworkLogTokenSearch.cpp): Strips spaces from the log and the token, hash-checks each window and verifies matches.
 - [PlayerCoachMatching.cpp](Practice/PlayerCoachMatching.cpp): Sort and match skill thresholds.
 - [ProblemDifficulty.cpp](Practice/ProblemDifficulty.cpp): Check for a hard opinion.
 - [RankingViolations.cpp](Practice/RankingViolations.cpp): Count adjacent ranking increases.
@@ -372,7 +372,7 @@ These bounds are for the code as written. Space includes stored input, graph rep
 | [BalancedTeams](Practice/BalancedTeams.cpp) | O(n) | O(n) |
 | [BulbasaurCount](Practice/BulbasaurCount.cpp) | O(n) | O(n) |
 | [ButtonPresses](Practice/ButtonPresses.cpp) | O(1) | O(1) |
-| [CinemaChoice](Practice/CinemaChoice.cpp) | O(n log U + m log(U + m)) | O(U + m) |
+| [CinemaChoice](Practice/CinemaChoice.cpp) | O((n + m) log U) | O(U + m) |
 | [DepartmentScoreExtremes](Practice/DepartmentScoreExtremes.cpp) | O(ds) | O(d + s) |
 | [IncreasingRun](Practice/IncreasingRun.cpp) | O(n) | O(n) |
 | [MaximumRideIncome](Practice/MaximumRideIncome.cpp) | O(n log n) | O(n) |

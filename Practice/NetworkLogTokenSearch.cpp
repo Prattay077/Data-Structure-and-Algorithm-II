@@ -25,6 +25,7 @@ int main() {
     log.erase(remove(log.begin(),log.end(),' '),log.end());
     cout<<"Suspicious Token: ";
     if(!getline(cin,token)) return 0;
+    token.erase(remove(token.begin(),token.end(),' '),token.end());
     int patternHash=0;
     for(unsigned char letter:token) patternHash=(patternHash+letter)%100;
     cout<<"\nPattern Hash = "<<patternHash<<"\n\n";

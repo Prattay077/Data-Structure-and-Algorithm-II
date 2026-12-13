@@ -18,10 +18,14 @@ int main() {
     pair<int,int> best{
         -1,-1
     };
+    auto spoken=[&](long long language){
+        auto found=speakers.find(language);
+        return found==speakers.end()?0:found->second;
+    };
     int selected=0;
     for(int film=0;film<films;++film){
         pair<int,int> score{
-            speakers[audio[film]],speakers[subtitles[film]]
+            spoken(audio[film]),spoken(subtitles[film])
         };
         if(score>best){
             best=score;
