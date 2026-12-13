@@ -1,0 +1,20 @@
+# Build output
+*.exe
+*.o
+*.obj
+*.out
+a.out
+exercise
+bin/
+obj/
+
+# Code::Blocks and editors
+*.cbp
+*.depend
+*.layout
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
